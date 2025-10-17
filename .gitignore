@@ -1,0 +1,7 @@
+./data/tot_dataset.json
+*.jsonl
+*.env
+./gpt4_proc_extracted/*.json
+*.json
+*.jsonl
+*.csv
